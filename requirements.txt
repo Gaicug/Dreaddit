@@ -1,0 +1,8 @@
+streamlit
+streamlit-webrtc
+SpeechRecognition
+joblib
+matplotlib
+numpy
+pandas
+scipy
